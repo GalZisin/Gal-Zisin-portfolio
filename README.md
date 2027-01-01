@@ -1,70 +1,61 @@
-# Getting Started with Create React App
+# Gal Zisin — Developer Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio website built with **Vite**, **React 19**, and **strict TypeScript**, upgraded from legacy Create React App (React 17) with a focus on performance, accessibility, clean structure, and maintainability.
 
-## Available Scripts
+## Tech Stack
 
-In the project directory, you can run:
+- **Framework:** React 19 + TypeScript 5
+- **Build Tool:** Vite 6
+- **Icons:** `react-icons` (no external Font Awesome / jQuery CDNs)
+- **Assets:** Optimized WebP imagery + custom SVG favicon
+- **Styling:** Responsive CSS with design tokens, high-contrast colors, `:focus-visible`, and `prefers-reduced-motion`
 
-### `npm start`
+## Getting Started
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```bash
+npm install
+npm run dev
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+The dev server starts at `http://localhost:3000`.
 
-### `npm test`
+## Scripts
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start local development server |
+| `npm run typecheck` | Run TypeScript type checking (`tsc --noEmit`) |
+| `npm run build` | Type-check and build production bundle to `dist/` |
+| `npm run preview` | Preview the production build locally |
 
-### `npm run build`
+## Project Structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```text
+public/
+  images/             # Optimized WebP project/hero/avatar images & OG preview
+  static/             # Downloadable CV PDF (CV_Gal_Zisin_EN.pdf)
+  favicon.svg         # Branded GZ SVG favicon
+  icon-192.png        # App icon (192x192)
+  icon-512.png        # App icon (512x512)
+  manifest.json       # Web app manifest
+src/
+  components/         # Navbar, Hero, About, Skills, Portfolio, Contact, Footer, ScrollToTop
+  data/               # profile.ts, projects.ts, skills.ts (structured content)
+  hooks/              # useScrollThreshold.ts, useTypedText.ts
+  App.tsx
+  index.css
+  main.tsx
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Updating Content
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Profile, bio, CV & social links:** Edit `src/data/profile.ts`
+- **Skills:** Edit `src/data/skills.ts`
+- **Projects & live demo URLs:** Edit `src/data/projects.ts`  
+  Adding a `liveUrl` property to any project automatically enables its **Live** button in both the project card and details modal. (Legacy `herokuapp.com` demo links were removed until migrated to Vercel, Netlify, or Render.)
 
-### `npm run eject`
+## Deployment
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Deploy directly to **Vercel**, **Netlify**, or **GitHub Pages**:
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
