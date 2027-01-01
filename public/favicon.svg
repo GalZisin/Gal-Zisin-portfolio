@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="GZ logo">
+  <rect width="128" height="128" rx="28" fill="#0d0f14"/>
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="none" stroke="#f43f5e" stroke-width="5"/>
+  <text x="64" y="83" text-anchor="middle" font-family="Ubuntu, Poppins, Arial, sans-serif" font-weight="700" font-size="58" fill="#ffffff" letter-spacing="-3">
+    G<tspan fill="#f43f5e">Z</tspan>
+  </text>
+</svg>
